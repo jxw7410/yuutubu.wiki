@@ -13,6 +13,7 @@
 * Videos belong to channels
 
 ## 4. Videos
+* User can upload videos
 * Have playback
 * Can be liked/dislike
 * Have view counts
