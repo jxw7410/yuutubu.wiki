@@ -14,7 +14,28 @@ Welcome to the yuutubu wiki!
 * index on `:email`, unique: true
 * index on `:session_token`, unique: true
 
-## 'likes'
+## `videos`
+| column name | data type | details |
+| --- | --- |  --- |
+| id | integer | not null, primary key |
+|user_id | integer | not null, foreign_key|
+* for now it seems youtube API can call videos based on id alone
+* video belongs to user
+
+## `comments`
+| column name | data type | details |
+| --- | --- |  --- |
+| id | integer | not null, primary key |
+| video_id | integer | not null, foreign key |
+| user_id | integer | not null ,foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+* index on '[:user_id, :video_id]', unique: true
+* user_id references users
+* video_id references videos
+
+
+## `likes/dislikes`
 | column name | data type | details |
 | --- | --- |  --- |
 | id  | integer | not null, primary key |
@@ -25,5 +46,7 @@ Welcome to the yuutubu wiki!
 * index on '[:user_id, :video_id]', unique: true
 * user_id references users
 * video_id references videos
+* at this time likes and dislikes are separate tables, but formatted similarly
+
  
 
