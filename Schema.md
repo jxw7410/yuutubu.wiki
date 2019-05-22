@@ -18,9 +18,12 @@ Welcome to the yuutubu wiki!
 | column name | data type | details |
 | --- | --- |  --- |
 | id | integer | not null, primary key |
-|user_id | integer | not null, foreign_key|
+| channel_id | integer | not null, foreign_key|
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
 * for now it seems youtube API can call videos based on id alone
-* video belongs to user
+* video belongs to channel
 
 ## `comments`
 | column name | data type | details |
