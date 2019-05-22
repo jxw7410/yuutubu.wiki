@@ -69,7 +69,7 @@ Welcome to the yuutubu wiki!
 | updated_at | datetime | not null |
 * user_id references users, unique for now; every user gets 1 channel
 
-## 'subscription'
+## 'subscriptions'
 | column name | data type | details |
 | --- | --- |  --- |
 | id  | integer | not null, primary key |
