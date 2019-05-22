@@ -54,7 +54,7 @@ Welcome to the yuutubu wiki!
 * may be polymorphic to add the like/dislike feature to comments.
 
  
-## 'views'
+## `views`
 | column name | data type | details |
 | --- | --- |  --- |
 | id  | integer | not null, primary key |
@@ -63,7 +63,7 @@ Welcome to the yuutubu wiki!
 | updated_at | datetime | not null |
 * video_id references videos
 
-## 'channels'
+## `channels`
 | column name | data type | details |
 | --- | --- |  --- |
 | id  | integer | not null, primary key |
@@ -72,7 +72,7 @@ Welcome to the yuutubu wiki!
 | updated_at | datetime | not null |
 * user_id references users, unique for now; every user gets 1 channel
 
-## 'subscriptions'
+## `subscriptions`
 | column name | data type | details |
 | --- | --- |  --- |
 | id  | integer | not null, primary key |
