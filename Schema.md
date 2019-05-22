@@ -47,6 +47,40 @@ Welcome to the yuutubu wiki!
 * user_id references users
 * video_id references videos
 * at this time likes and dislikes are separate tables, but formatted similarly
+* functions like a join table 
+* may be polymorphic to add the like/dislike feature to comments.
 
  
+## 'views'
+| column name | data type | details |
+| --- | --- |  --- |
+| id  | integer | not null, primary key |
+| video_id | integer | not null, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+* video_id references videos
+
+## 'channels'
+| column name | data type | details |
+| --- | --- |  --- |
+| id  | integer | not null, primary key |
+| user_id | integer | not null, foreign key|
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+* user_id references users, unique for now; every user gets 1 channel
+
+## 'subscription'
+| column name | data type | details |
+| --- | --- |  --- |
+| id  | integer | not null, primary key |
+| user_id | integer | not null, foreign key|
+| channel_id | integer |  not null, foreign key|
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+* functions like a join table
+* user_id references user
+* channel_id references channel
+* user can have many subscription
+* channel has many subscribers
+
 
