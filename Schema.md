@@ -13,3 +13,5 @@ Welcome to the yuutubu wiki!
 * index on `[:username, :username_number]`, unique: true
 * index on `:email`, unique: true
 * index on `:session_token`, unique: true
+
+## 'likes'
