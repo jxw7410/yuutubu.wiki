@@ -15,3 +15,15 @@ Welcome to the yuutubu wiki!
 * index on `:session_token`, unique: true
 
 ## 'likes'
+| column name | data type | details |
+| --- | --- |  --- |
+| id  | integer | not null, primary key |
+| video_id | integer | not null, foreign key |
+| user_id | integer | not null ,foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+* index on '[:user_id, :video_id]', unique: true
+* user_id references users
+* video_id references videos
+ 
+
