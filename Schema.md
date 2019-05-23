@@ -41,6 +41,7 @@ Welcome to the yuutubu wiki!
 | column name | data type | details |
 | --- | --- |  --- |
 | id | integer | not null, primary key |
+| body | text | not null |
 | video_id | integer | not null, foreign key |
 | user_id | integer | not null ,foreign key |
 | created_at | datetime | not null |
