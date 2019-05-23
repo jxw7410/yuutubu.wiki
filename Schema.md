@@ -12,16 +12,30 @@ Welcome to the yuutubu wiki!
 * index on `:email`, unique: true
 * index on `:session_token`, unique: true
 
+## `channels`
+| column name | data type | details |
+| --- | --- |  --- |
+| id  | integer | not null, primary key |
+| name | string | not null |
+| user_id | integer | not null, foreign key|
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+* user_id references user
+* users can have multiple channels
+
 ## `videos`
 | column name | data type | details |
 | --- | --- |  --- |
 | id | integer | not null, primary key |
+| title | string | not null |
+| user_id | integer | not null |
 | channel_id | integer | not null, foreign_key|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-
-* for now it seems youtube API can call videos based on id alone
+* May use AWS to store videos, and other db things
 * video belongs to channel
+* video belongs to a uploader (user)
+* can be searched 
 
 ## `comments`
 | column name | data type | details |
@@ -49,7 +63,7 @@ Welcome to the yuutubu wiki!
 * video_id references videos
 * at this time likes and dislikes are separate tables, but formatted similarly
 * functions like a join table 
-* may be polymorphic to add the like/dislike feature to comments.
+* may be polymorphic to add the like/dislike feature to comments. (BONUS) 
 
  
 ## `views`
@@ -61,14 +75,6 @@ Welcome to the yuutubu wiki!
 | updated_at | datetime | not null |
 * video_id references videos
 
-## `channels`
-| column name | data type | details |
-| --- | --- |  --- |
-| id  | integer | not null, primary key |
-| user_id | integer | not null, foreign key|
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
-* user_id references users, unique for now; every user gets 1 channel
 
 ## `subscriptions`
 | column name | data type | details |
