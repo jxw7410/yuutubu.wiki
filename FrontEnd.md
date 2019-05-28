@@ -5,6 +5,11 @@
   * Footers
 
 
+# Auth
+* Path: '/login' or '/signup'
+* Login/Sign Up pages
+* SessionForm
+
 # Index
 * Path: '/'
 * Initial page, display an index of videos
