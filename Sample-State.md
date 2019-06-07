@@ -4,19 +4,22 @@
                 1: {
                     id: 1,
                     username: 'cheese',
-                    email: 'cheese@aoe2.com'
+                    email: 'cheese@aoe2.com',
+                    channel_id: 26
                 },
 
                 2: {
                     id: 2,
                     username: 'steak',
                     email: 'steak@aoe2.com'
+                    channel_id: 27
                 },
 
                 3: {
                     id: 3
                     username: 'jimmy',
                     email: 'jimmy@aoe2.com'
+                    channel_id: 28
                 }
             }
 
@@ -25,82 +28,96 @@
                     id: 1,
                     name: 'firstlol',
                     user_id: 2,
+                    video_ids: [1, 2, 3, 4]
                 }
 
                 2: {
                     id: 2,
                     name: 'firstchannelsucks',
                     user_id: 1,    
+                    video_ids: [5, 6, 7, 8]
                 }
 
                 3: {
                     id: 3,
                     name: 'NoSwearingInMyAnimeChannel',
-                    user_id: 1,        
+                    user_id: 1,
+                    video_ids: [9 , 10, 11, 12]        
                 }
             }
 
             videos:{
                 1: {
                     id: 1,
-                    name: "Oh? You're approaching me?",
+                    title: "Oh? You're approaching me?",
+                    description: "JOJO!"
                     user_id: 1,
                     channel_id: 3,
+                    created_at: "Jan 1 0000",
+                    duration: 30,
+                    likeCount: 0,
+                    dislikeCount: 0,
+                    videoUrl: "/",
+                    views: 0
                 }
 
-                2: {
-                    id: 2,
-                    name: '',
-                    user_id: 1,
-                    channel_id: 3,
-                }
 
                 3: {
                     id: 3,
-                    name: 'Splatoon: I wish squids were real',
+                    title: 'Splatoon: I wish squids were real',
+                    description: "Splatoon is love! Splatoon is life!"
                     user_id: 2,
-                    channel_id: 1
+                    channel_id: 1,
+                    created_at: "Jan 1 0000",
+                    duration: 30,
+                    likeCount: 0,
+                    dislikeCount: 0,
+                    videoUrl: "/",
+                    views: 0
                 }
             }
 
-            comments: {
+           video_posts: {
                 1: {
                     id : 1,
-                    body: "I can't beat the s*** out of you without getting close",
                     user_id: 3,
-                    video_id: 1
-
+                    video_id: 1,
+                    user: "some name",
+                    description: "I can't beat the s*** out of you without getting close",
+                    created_at: 'May 05 2005",
                 },
 
                 2:{
                     id: 2,
-                    body: "Well, don't i have some news for you",
                     user_id: 3,
-                    video_id: 3
+                    video_id: 3,
+                    user: "some name",
+                    description: "ZA WARUDO",
+                    created_at: 'May 05 2005",
                 }
             }
+             
+              like: {
+                  id: 1,
+                  category: "LIKES",
+                },
+
+              subscriptions: {
+                  channel_id: [1 , 2]
+              }
         },
-
-        likes: {
-            video_id: 1,
-            count: 2,
-        },
-
-        dislikes: {
-            video_id: 1,
-            count: 2,            
-        },
-
-        subscribers: {
-            count: 2
-        }
-
-        subscriptions: {
-            channel_id: [1 , 2]
-        }
     
-        views{
-            count: 1
+        errors: [],
+        
+        scrollingPaginationOffset: 0,
+        
+        session: {
+            id: 1,
+            email: "Some email",
+            username: "Also your channelname actually",
+            channel_id: 1
         }
-
-    }
+       ui: {
+          modal: null 
+       }
+  }
