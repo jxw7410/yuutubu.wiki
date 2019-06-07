@@ -1,6 +1,6 @@
 Welcome to the yuutubu wiki!
 
-Yuutubu is a p̶a̶t̶h̶e̶t̶i̶c̶ copy of Youtube, using the following technologies: React, Redux, and Rails.
+Yuutubu is an app built in the likeness of Youtube, using the following technologies: React, Redux, and Rails.
 
 [Backend](https://github.com/jxw7410/yuutubu/wiki/Backend)
 
